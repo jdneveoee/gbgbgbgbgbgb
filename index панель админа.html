@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Панель администратора</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Вход в панель администратора</h1>
+        <div id="loginForm">
+            <input type="text" id="username" placeholder="Логин" required>
+            <input type="password" id="password" placeholder="Пароль" required>
+            <button onclick="login()">Войти</button>
+        </div>
+<nav>
+            <a href="index регистрация.html".html">Войти</a>
+            <a href="index формирование.html">Заказы</a>
+            <a href="index просмотр заявок.html">Оставить заявку</a>
+           
+        </nav>
+        <div id="adminPanel" style="display:none;">
+            <h2>Список заказов</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Заказа</th>
+                        <th>ФИО клиента</th>
+                        <th>Тариф</th>
+                        <th>Статус</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody id="adminOrderList">
+                    <!-- Пример заказа -->
+                    <tr>
+                        <td>1</td>
+                        <td>Иванов Иван Иванович</td>
+                        <td>Эконом</td>
+                        <td><span class="status new">Новый</span></td>
+                        <td>
+                            <button onclick="updateStatus(1, 'in_progress')">В пути</button>
+                            <button onclick="updateStatus(1, 'completed')">Выполнен</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Петров Петр Петрович</td>
+                        <td>Бизнес</td>
+                        <td><span class="status new">Новый</span></td>
+                        <td>
+                            <button onclick="updateStatus(2, 'in_progress')">В пути</button>
+                            <button onclick="updateStatus(2, 'completed')">Выполнен</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

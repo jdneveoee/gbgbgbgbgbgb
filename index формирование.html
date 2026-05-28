@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Формирование заказа</title>
+</head>
+<nav>
+            <a href="index регистрация.html".html">Войти</a>
+            <a href="index формирование.html">Заказы</a>
+            <a href="index просмотр заявок.html">Оставить заявку</a>
+            <a href="index панель админа.html">Панель администратора</a>
+        </nav>
+<body>
+    <div class="container">
+        <h1>Формирование заказа</h1>
+        <form id="orderForm">
+            <label for="tariff">Тариф:</label>
+            <select id="paymentMethod" required>
+                
+                <option value="cash">эконом</option>
+                <option value="transfer">комфорт </option>
+                <option value="transfer">бизнес </option>
+            
+
+            <label for="date">Дата:</label>
+            <input type="date" id="date" required>
+
+            <label for="from">Пункт отправления:</label>
+            <input type="text" id="from" required>
+
+            <label for="to">Пункт прибытия:</label>
+            <input type="text" id="to" required>
+
+            <label for="paymentMethod">Способ оплаты:</label>
+            <select id="paymentMethod" required>
+                <option value="">Выберите способ оплаты</option>
+                <option value="cash">Наличными</option>
+                <option value="transfer">Переводом по номеру телефона</option>
+            </select>
+
+            <button type="submit">Отправить заказ</button>
+        </form>
+    </div>
+</body>
+</html>
